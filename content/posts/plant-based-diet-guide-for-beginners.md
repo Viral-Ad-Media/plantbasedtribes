@@ -3,7 +3,15 @@ title: The Plant-Based Diet Guide for Beginners
 excerpt: Everything you need to know to start eating plant-based, from what to eat and where to get protein to simple swaps and common mistakes.
 kind: article
 categories: articles/mindset/beginners-guide, articles/nourishment/nutrition
+focusKeyword: plant-based diet
+secondaryKeywords: vegan diet
+seoTitle: "Plant-Based Diet: The Complete Beginner's Guide (2026)"
+metaDescription: "New to a plant-based diet? Our complete beginner's guide covers what to eat, protein, key nutrients like B12, easy swaps and the mistakes to avoid."
+imageAlt: "Colourful plant-based diet foods including vegetables, beans, grains and nuts"
+tags: beginners, nutrition, how to, vegan basics
 ---
+Starting a plant-based diet doesn't have to mean overhauling your whole life overnight.
+
 Thinking about eating more plants? Whether you want to go fully vegan or simply cut back on meat, this guide covers the basics so you can start with confidence.
 
 ## What is a plant-based diet?
@@ -59,6 +67,35 @@ If you have a health condition, are pregnant or are planning a big dietary chang
 3. **Forgetting B12.** Make supplementing a habit from day one.
 4. **Trying to change everything overnight.** Start with a few meals a week and build from there.
 
+## What a day on a plant-based diet looks like
+
+Here's a simple example to show how easy it can be:
+
+- **Breakfast:** A [green berry smoothie](/green-berry-smoothie) or porridge with peanut butter and banana.
+- **Lunch:** A big [quinoa chickpea salad](/quinoa-chickpea-salad) you made on Sunday.
+- **Dinner:** A bowl of [hearty red lentil soup](/lentil-soup) with crusty bread.
+- **Snack:** Fruit, a handful of nuts or an [almond cherry pepita bar](/almond-cherry-pepita-bars).
+
+That's a day full of fibre, plant protein and colour, with no special products needed.
+
+## Trusted resources
+
+For more detail, the [Harvard Healthy Eating Plate](https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/) is a clear visual guide to balanced meals, and the [NHS guide to the vegan diet](https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/) covers the nutrients to watch. The [NIH fact sheet on vitamin B12](https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/) explains why a supplement matters on a fully vegan diet.
+
 ## Getting started
 
 Pick three recipes to try this week, stock your pantry with a few staples (tinned beans, lentils, grains, spices and stock) and be kind to yourself. Every plant-based meal counts. Our [7-day meal plan for beginners](/plant-based-diet-meal-plan-for-beginners) is a great next step.
+
+## Frequently asked questions
+
+### Is a plant-based diet the same as a vegan diet?
+
+Not always. A vegan diet excludes all animal products. A plant-based diet focuses on whole plant foods and may or may not include small amounts of animal products, depending on who you ask.
+
+### Will I lose weight on a plant-based diet?
+
+Many people do, because whole plant foods are high in fibre and lower in calories. But it isn't guaranteed. Portion sizes and how much processed food you eat still matter.
+
+### How do I start a plant-based diet?
+
+Start small. Try two or three plant-based dinners a week, learn a few recipes you love, then build from there. Our [7-day meal plan](/plant-based-diet-meal-plan-for-beginners) makes the first week simple.

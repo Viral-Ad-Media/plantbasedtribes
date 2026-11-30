@@ -65,9 +65,9 @@ export function MediaPicker({
           <h1>{title}</h1>
           <button type="button" className="text-2xl text-[#646970]" aria-label="Close" onClick={onClose}>×</button>
         </header>
-        <div className="wp-tabs px-4 pt-2">
-          <button type="button" aria-selected={tab === "upload"} onClick={() => setTab("upload")}>Upload files</button>
-          <button type="button" aria-selected={tab === "library"} onClick={() => setTab("library")}>Media Library</button>
+        <div role="tablist" className="wp-tabs px-4 pt-2">
+          <button type="button" role="tab" aria-selected={tab === "upload"} onClick={() => setTab("upload")}>Upload files</button>
+          <button type="button" role="tab" aria-selected={tab === "library"} onClick={() => setTab("library")}>Media Library</button>
         </div>
         <div className="body">
           {error && <div className="wp-notice wp-notice-error"><p>{error}</p></div>}

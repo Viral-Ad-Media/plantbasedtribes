@@ -3,7 +3,15 @@ title: The Best Plant-Based Protein Sources
 excerpt: How much protein do you need, and which plant foods provide the most? A practical guide with easy ways to add protein to every meal.
 kind: article
 categories: articles/nourishment/nutrition, articles
+focusKeyword: plant-based protein
+secondaryKeywords: complete protein
+seoTitle: "Plant-Based Protein: 12 Best Sources and How Much You Need"
+metaDescription: "The best plant-based protein sources, from tofu and lentils to hemp seeds, with a handy table, how much protein you need and easy ways to eat more."
+imageAlt: "Plant-based protein sources including tofu, lentils, chickpeas, edamame and seeds"
+tags: protein, nutrition, beginners, high protein
 ---
+Getting enough plant-based protein is easier than most people think.
+
 "But where do you get your protein?" If you eat plant-based, you'll hear this a lot. The short answer: from lots of places. Here's a practical guide to the best plant-based protein sources and how to include them every day.
 
 ## How much protein do you need?
@@ -29,9 +37,15 @@ The figures below are approximate and vary by brand and preparation.
 | Rolled oats | ½ cup (40 g) | ~5 g |
 | Soya milk | 1 cup (250 ml) | ~7–8 g |
 
-## What about "complete" protein?
+## What about complete protein?
 
 Proteins are made of amino acids, nine of which we must get from food. Soya, quinoa and hemp contain all nine in good amounts. Other plant foods may be lower in one or two, but you don't need to combine them at every meal. Eating a variety of protein sources across the day covers your needs.
+
+## Plant-based protein for athletes and active people
+
+If you train hard, your needs may be closer to 1.2 to 2 g of protein per kilogram of body weight. Spread it over three or four meals and include a protein-rich food after training.
+
+Tofu, tempeh, seitan, lentils and soya milk are the easiest ways to boost intake. A plant protein powder can help on busy days, but it isn't essential.
 
 ## Easy ways to add protein to every meal
 
@@ -48,6 +62,24 @@ Proteins are made of amino acids, nine of which we must get from food. Soya, qui
 - [Baked Falafel with Cucumbers and Tahini](/baked-falafel-with-cucumbers-and-tahini)
 - [Sesame Soba Noodles](/sesame-soba-noodles)
 
+## Trusted resources
+
+The [Harvard Nutrition Source guide to protein](https://nutritionsource.hsph.harvard.edu/what-should-you-eat/protein/) explains how plant and animal protein compare for long-term health. For the full nutrient profile of any food, search the [USDA FoodData Central database](https://fdc.nal.usda.gov/).
+
 ## The bottom line
 
-You don't need meat to get enough protein. Include a protein-rich plant food at every meal, eat a variety across the day and make sure you're eating enough overall. If you have specific health needs, a registered dietitian can help you plan.
+You don't need meat to get enough protein. Plant-based protein is varied, affordable and easy to fit into every meal. Include a protein-rich plant food at every meal, eat a variety across the day and make sure you're eating enough overall. If you have specific health needs, a registered dietitian can help you plan.
+
+## Frequently asked questions
+
+### Is plant-based protein as good as animal protein?
+
+Yes, when you eat a variety. Soya, quinoa and hemp contain all essential amino acids, and combining beans, grains, nuts and seeds over the day covers the rest.
+
+### What is the highest plant-based protein food?
+
+Seitan, made from wheat gluten, has about 25 g of protein per 100 g. Tempeh, tofu, edamame and lentils are also excellent sources.
+
+### Do I need protein powder on a plant-based diet?
+
+No. Most people get enough plant-based protein from whole foods. Powder can be convenient for athletes or anyone with higher needs.

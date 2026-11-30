@@ -6,7 +6,15 @@ prep: 15
 cook: 10
 servings: 4
 categories: recipe/diet/vegan, method/30-minutes-or-less, method/easy-weeknight-dinners
+focusKeyword: peanutty noodles
+secondaryKeywords: garam masala
+seoTitle: "Peanutty Noodles: Easy Indian-Spiced Recipe in 20 Minutes"
+metaDescription: "Indian-spiced peanutty noodles tossed in a creamy peanut sauce with garam masala, ginger and lime, loaded with crunchy veg. An easy vegan fusion dinner."
+imageAlt: "Indian-spiced peanutty noodles with cabbage, peppers, coriander and peanuts"
+tags: noodles, peanuts, indian, fusion
 ---
+These peanutty noodles mix a classic peanut sauce with warm Indian spices for a fusion favourite.
+
 This fusion dish takes a classic peanut noodle sauce and adds warming Indian spices: garam masala, cumin and fresh ginger. The result is rich, fragrant and a little spicy, with plenty of crunch from fresh vegetables.
 
 ## Ingredients
@@ -40,6 +48,29 @@ This fusion dish takes a classic peanut noodle sauce and adds warming Indian spi
 4. Add the noodles and sauce and toss together, loosening with a splash of noodle water if needed.
 5. Serve topped with spring onions, coriander and peanuts.
 
-## Tips
-
+## Tips for the best peanutty noodles
 - Add tofu or chickpeas for extra protein.
+
+## Why garam masala and peanut work so well
+
+Garam masala is a warm blend of spices like cinnamon, cardamom, clove and cumin. It adds depth to the creamy, nutty sauce, while ginger and lime keep it bright.
+
+Stir-fry the vegetables quickly over high heat so they stay crunchy. That texture contrast is what makes the peanutty noodles so moreish.
+
+## Serving ideas
+
+Top with coriander, peanuts and a squeeze of lime. For a simpler peanut-lime version, try our [peanut noodle kale bowl](/peanut-noodles-kale-bowl). It also pairs well with the [spiced sweet potato salad](/spiced-peanut-sweet-potato-salad). Learn about the benefits of nuts at the [Harvard Nutrition Source](https://nutritionsource.hsph.harvard.edu/nuts-for-the-heart/).
+
+## Frequently asked questions
+
+### Are peanutty noodles spicy?
+
+They're warmly spiced rather than hot. Add chilli flakes or green chilli for heat.
+
+### Can I make them gluten-free?
+
+Yes. Use rice noodles and tamari instead of soy sauce.
+
+### Can I eat peanutty noodles cold?
+
+Yes. They make a great packed lunch. Add a splash of water or lime to loosen the sauce.

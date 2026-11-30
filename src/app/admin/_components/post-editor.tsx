@@ -269,9 +269,9 @@ export function PostEditor(props: EditorProps) {
 
           <div className="wp-postbox !mb-5">
             <div className="flex items-end justify-between bg-[#f0f0f1]">
-              <div className="wp-tabs w-full !border-b-0 px-1 pt-1">
-                <button type="button" aria-selected={tab === "write"} onClick={() => setTab("write")}>Write</button>
-                <button type="button" aria-selected={tab === "preview"} onClick={() => setTab("preview")}>Preview</button>
+              <div role="tablist" className="wp-tabs w-full !border-b-0 px-1 pt-1">
+                <button type="button" role="tab" aria-selected={tab === "write"} onClick={() => setTab("write")}>Write</button>
+                <button type="button" role="tab" aria-selected={tab === "preview"} onClick={() => setTab("preview")}>Preview</button>
               </div>
             </div>
             {tab === "write" && (

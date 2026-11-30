@@ -19,6 +19,8 @@ export default async function Tools({ searchParams }: { searchParams: Promise<{ 
           <div className="inside space-y-3">
             <p>Download a JSON file with all posts, pages, categories, tags, SEO fields, affiliate products, redirects, menus, widgets and settings.</p>
             <p className="description">User accounts and uploaded image files are not included. Keep a copy before big changes.</p>
+            {/* A plain link: this is a file download from a route handler, not a page. */}
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
             <a href="/admin/tools/export" className="wp-btn wp-btn-primary">Download Export File</a>
           </div>
         </div>

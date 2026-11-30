@@ -68,9 +68,9 @@ export function SeoPanel({ p, set, result, settings, site, onPickOgImage }: Prop
           {result.score >= settings.publishThreshold ? "Ready to publish" : `Needs ${settings.publishThreshold}+ to publish`}
         </span>
       </div>
-      <div className="wp-tabs px-2 pt-2">
+      <div role="tablist" className="wp-tabs px-2 pt-2">
         {(["general", "advanced", "schema", "social"] as const).map((t) => (
-          <button key={t} type="button" aria-selected={tab === t} onClick={() => setTab(t)} className="capitalize">
+          <button key={t} type="button" role="tab" aria-selected={tab === t} onClick={() => setTab(t)} className="capitalize">
             {t}
           </button>
         ))}

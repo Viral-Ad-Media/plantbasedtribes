@@ -21,7 +21,11 @@ function diff(a: string, b: string) {
   let i = 0;
   let j = 0;
   while (i < n && j < m) {
-    if (x[i] === y[j]) (out.push({ t: "same", s: x[i] }), i++, j++);
+    if (x[i] === y[j]) {
+      out.push({ t: "same", s: x[i] });
+      i++;
+      j++;
+    }
     else if (dp[i + 1][j] >= dp[i][j + 1]) out.push({ t: "del", s: x[i++] });
     else out.push({ t: "add", s: y[j++] });
   }
