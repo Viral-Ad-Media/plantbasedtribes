@@ -32,8 +32,35 @@ export async function getSession() {
   return auth.api.getSession({ headers: await headers() });
 }
 
+export const ROLES = {
+  admin: "Administrator",
+  editor: "Editor",
+  author: "Author",
+  reader: "Subscriber",
+} as const;
+export type Role = keyof typeof ROLES;
+
+export function roleOf(session: { user: unknown } | null | undefined): Role | null {
+  const r = (session?.user as { role?: string } | undefined)?.role;
+  return r && r in ROLES ? (r as Role) : null;
+}
+
+/** Administrators only: users, settings. */
 export async function requireAdmin() {
   const session = await getSession();
-  if (!session || (session.user as { role?: string }).role !== "admin") return null;
+  if (roleOf(session) !== "admin") return null;
   return session;
+}
+
+/** Anyone who can use the dashboard: administrators, editors and authors. */
+export async function requireStaff() {
+  const session = await getSession();
+  const role = roleOf(session);
+  if (!session || !role || role === "reader") return null;
+  return { ...session, role };
+}
+
+/** Editors and admins can manage everyone's content; authors only their own. */
+export function canEditOthers(role: Role | null) {
+  return role === "admin" || role === "editor";
 }
