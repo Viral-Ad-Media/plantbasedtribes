@@ -3,6 +3,7 @@ import { drizzleAdapter } from "better-auth/adapters/drizzle";
 import { nextCookies } from "better-auth/next-js";
 import { headers } from "next/headers";
 import { db, schema } from "@/db";
+import { sendEmail } from "@/lib/email";
 
 export const auth = betterAuth({
   database: drizzleAdapter(db, {
@@ -19,6 +20,15 @@ export const auth = betterAuth({
     minPasswordLength: 10,
     // New sign-ups are readers. Promote an editor with `npm run make-admin`.
     disableSignUp: process.env.DISABLE_SIGNUP === "true",
+    resetPasswordTokenExpiresIn: 60 * 60,
+    sendResetPassword: async ({ user, url }) => {
+      await sendEmail({
+        to: user.email,
+        subject: "Reset your Plant Based Tribes password",
+        text: `Hi ${user.name},\n\nSomeone asked to reset the password for your account. If that was you, open this link within an hour:\n\n${url}\n\nIf it wasn't you, ignore this email and your password stays the same.`,
+        html: `<p>Hi ${user.name.replace(/</g, "&lt;")},</p><p>Someone asked to reset the password for your account. If that was you, use the button below within an hour.</p><p><a href="${url}" style="display:inline-block;padding:12px 20px;background:#184906;color:#fff;border-radius:999px;text-decoration:none;font-weight:600">Reset password</a></p><p>If it wasn't you, ignore this email and your password stays the same.</p>`,
+      });
+    },
   },
   user: {
     additionalFields: {

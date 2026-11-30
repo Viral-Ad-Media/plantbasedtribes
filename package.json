@@ -10,7 +10,8 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:push": "drizzle-kit push",
-    "db:seed": "tsx scripts/seed.ts",
+    "db:seed": "tsx --conditions=react-server scripts/seed.ts",
+    "seo:audit": "tsx scripts/seo-audit.ts",
     "make-admin": "tsx scripts/make-admin.ts"
   },
   "dependencies": {

@@ -64,3 +64,5 @@
 .pb-product-cons li::before { content: "✕"; position: absolute; left: 0; color: #b32d2e; font-weight: 700; }
 .pb-product-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem; margin: 0.9rem 0 0 !important; }
 .pb-product-price { font-size: 1.15rem; font-weight: 700; }
+
+.pb-disclosure { font-size: 0.875rem; color: #5a6155; background: #f2efe7; border-radius: 0.75rem; padding: 0.75rem 1rem; }

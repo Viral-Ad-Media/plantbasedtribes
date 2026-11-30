@@ -6,6 +6,7 @@ import { db, schema } from "@/db";
 import type { Product } from "@/db/schema";
 import { htmlToText, slugify } from "@/lib/seo/analyze";
 import { productHtml } from "@/lib/product-html";
+import { getWidgets } from "@/lib/settings";
 
 /*
  * Post body renderer. Markdown plus a few WordPress-style shortcodes:
@@ -104,6 +105,9 @@ export async function renderPostBody(markdown: string): Promise<{ segments: Body
   const toc: TocItem[] = [];
   const used = new Set<string>();
   const segments: BodySegment[] = [];
+  // Settings → Widgets → "Post disclosure", shown on posts that contain affiliate products.
+  const { postDisclosure } = await getWidgets();
+  if (postDisclosure && products.length) segments.push({ type: "html", html: `<p class="pb-disclosure">${esc(postDisclosure)}</p>` });
   const parts = markdown.split(/(\[product[^\]]*\])/gi);
   for (const part of parts) {
     const pm = part.match(/^\[product[^\]]*id\s*=\s*["“]?(\d+)/i);

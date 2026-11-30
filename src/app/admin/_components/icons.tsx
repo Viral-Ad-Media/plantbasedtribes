@@ -17,6 +17,15 @@ export const Icons = {
   seo: (
     <svg {...base}><path d="M3 16.5V12M7.5 16.5V9M12 16.5V11M16.5 16.5V4" /><path d="M3 8l4.5-4 4.5 3 4.5-4" /></svg>
   ),
+  products: (
+    <svg {...base}><path d="M3 3.5h2l2 9.5h8.5l1.5-7H6" /><circle cx="8" cy="16.5" r="1.2" /><circle cx="14.5" cy="16.5" r="1.2" /></svg>
+  ),
+  appearance: (
+    <svg {...base}><path d="M13 3l4 4-8.5 8.5H4.5v-4z" /><path d="M3 17.5h14" /></svg>
+  ),
+  tools: (
+    <svg {...base}><path d="M12.5 3.5a3.5 3.5 0 0 0-3.3 4.6L3.5 13.8 6.2 16.5l5.7-5.7a3.5 3.5 0 0 0 4.6-3.3l-2 2-2-.6-.6-2z" /></svg>
+  ),
   users: (
     <svg {...base}><circle cx="10" cy="6.5" r="3.5" /><path d="M3 17.5c.8-3.4 3.6-5 7-5s6.2 1.6 7 5" /></svg>
   ),
