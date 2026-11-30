@@ -16,7 +16,29 @@ The original post text was not in the backup, so all 63 posts in `content/posts/
 - Home page, recipe index, category pages with sub-categories, search, tips and about pages
 - `sitemap.xml` and `robots.txt` generated from the database
 - Email and password accounts (Better Auth)
-- Admin area at `/admin` to create, edit, publish and delete posts (Markdown, sanitised on render)
+- A WordPress-style admin at `/admin` (see below)
+
+## Admin dashboard
+
+The admin at `/admin` follows the familiar WordPress layout: a dark sidebar, list tables with bulk actions and a two-column editor. It is original code, not WordPress.
+
+- **Posts and Pages:** list tables with search, status filters, bulk edit (status, categories, tags) and trash. The editor has Publish, Categories, Tags, Featured image and Table of contents boxes, an autosave every 30 seconds and full revision history with compare and restore.
+- **Block extras:** toolbar buttons insert galleries, columns, buttons, embeds and affiliate products as shortcodes (`[gallery]`, `[columns][col]…[/col][/columns]`, `[button]`, `[embed]`, `[product id="…"]`).
+- **Products:** affiliate products with image, link, price, rating, pros and cons, badge, colours and three layouts, with a live preview. Clicks go through `/go/<id>` and are counted.
+- **Media:** drag-and-drop uploads (photos are resized in the browser, so large files work), crop, rotate and alt text.
+- **Categories, Tags, Users** (Administrator, Editor, Author, Contributor, Subscriber) and **Profile**.
+- **Appearance:** header and footer menus, and widgets (announcement bar, footer columns).
+- **SEO:** a Rank Math-style panel on every post with focus and secondary keywords, SEO title, meta description, slug, robots, canonical, schema type and social previews, plus a 0-100 score with 24 checks. **Posts scoring below the publish threshold (80 by default) cannot be published**; they are saved as drafts or sent for review. The SEO page audits every post, and Redirections manages 301/302/410 rules.
+- **Tools:** JSON export and import, including WordPress WXR files (Rank Math meta is mapped across).
+- **Password reset** at `/forgot-password`. Set `RESEND_API_KEY` to send emails; otherwise the link is printed in the server log.
+
+Check every post's SEO score without a database:
+
+```bash
+npm run seo:audit                 # all posts, lowest first; exits 1 if any are below 80
+npm run seo:audit -- --verbose    # also lists the failing checks
+npm run seo:audit -- lentil-soup  # one post
+```
 
 ## Getting started
 
@@ -45,7 +67,7 @@ Import the repo in Vercel, add the environment variables from `.env.example` (se
 
 ## Content
 
-- `content/posts/*.md`: post bodies with frontmatter (`title`, `excerpt`, `kind`, `prep`, `cook`, `servings`, `categories`)
+- `content/posts/*.md`: post bodies with frontmatter (`title`, `excerpt`, `kind`, `prep`, `cook`, `servings`, `categories`, and the SEO fields `focusKeyword`, `secondaryKeywords`, `seoTitle`, `metaDescription`, `imageAlt`, `tags`). Every post currently scores 92 or higher.
 - `src/db/seed-data.json`: slugs, images and categories recovered from the old sitemaps
 
 Re-running `npm run db:seed` overwrites posts with the Markdown files, so once you start editing in `/admin`, treat the database as the source of truth.

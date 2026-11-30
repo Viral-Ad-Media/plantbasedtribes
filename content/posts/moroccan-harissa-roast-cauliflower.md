@@ -6,7 +6,15 @@ prep: 15
 cook: 60
 servings: 4
 categories: recipe/diet/vegan, recipe/season/winter, method/10-ingredients-or-less
+focusKeyword: harissa roast cauliflower
+secondaryKeywords: whole roasted cauliflower
+seoTitle: "Harissa Roast Cauliflower: Stunning Moroccan Recipe (1 Hour)"
+metaDescription: "A whole harissa roast cauliflower, coated in spicy Moroccan harissa and roasted until tender, served with herby couscous, pomegranate and yoghurt."
+imageAlt: "Whole Moroccan harissa roast cauliflower with couscous and pomegranate"
+tags: cauliflower, moroccan, centrepiece, spicy
 ---
+This harissa roast cauliflower makes a stunning, spicy centrepiece for any table.
+
 Roasting a whole cauliflower makes a dramatic centrepiece for any table. Coated in a smoky, spicy harissa paste, it roasts until tender inside and crisp at the edges. Serve with fluffy couscous and cooling plant yoghurt.
 
 ## Ingredients
@@ -31,6 +39,29 @@ Roasting a whole cauliflower makes a dramatic centrepiece for any table. Coated 
 5. Meanwhile, pour boiling water over the couscous, cover for 5 minutes, then fluff and stir through the herbs.
 6. Serve the cauliflower in wedges on the couscous with pomegranate seeds and a spoonful of yoghurt.
 
-## Tips
-
+## Tips for the best harissa roast cauliflower
 - Use quinoa instead of couscous to make it gluten-free.
+
+## How to roast a whole cauliflower
+
+Simmer the whole cauliflower in salted water for 5 minutes first. Par-boiling makes sure the core is tender by the time the outside is charred.
+
+Pat it dry, then coat it generously in the harissa mixture so it clings. Roast at 200°C until deeply browned. A whole roasted cauliflower should be tender when pierced with a knife.
+
+## Serving ideas
+
+Serve on a bed of herby couscous with pomegranate seeds and a drizzle of plant yoghurt. It pairs beautifully with our [roasted cauliflower salad with tahini](/roasted-cauliflower-salad) or [baked falafel](/baked-falafel-with-cucumbers-and-tahini). Cauliflower is packed with vitamin C; see [USDA FoodData Central](https://fdc.nal.usda.gov/).
+
+## Frequently asked questions
+
+### Is harissa roast cauliflower very spicy?
+
+Harissa varies in heat. Rose harissa is milder. Mix it with yoghurt or maple syrup to tone it down.
+
+### Can I cut the cauliflower into florets?
+
+Yes. Florets roast in 25 to 30 minutes and are easier to serve.
+
+### What goes with harissa roast cauliflower?
+
+Couscous, flatbreads, hummus and a crisp green salad all work well.

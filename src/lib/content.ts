@@ -24,7 +24,7 @@ export async function getPublishedPosts(opts: { limit?: number; offset?: number 
   return db
     .select()
     .from(post)
-    .where(eq(post.status, "published"))
+    .where(and(eq(post.status, "published"), eq(post.type, "post")))
     .orderBy(desc(post.publishedAt), desc(post.id))
     .limit(opts.limit ?? 100)
     .offset(opts.offset ?? 0);
@@ -115,4 +115,18 @@ export async function searchPosts(q: string) {
     .where(and(eq(post.status, "published"), or(sql`${post.title} ilike ${term}`, sql`${post.excerpt} ilike ${term}`)))
     .orderBy(desc(post.publishedAt))
     .limit(50);
+}
+
+export async function getTagBySlug(slug: string) {
+  const rows = await db.select().from(schema.tag).where(eq(schema.tag.slug, slug)).limit(1);
+  return rows[0] ?? null;
+}
+
+export async function getPostsWithTag(tagId: number) {
+  return db
+    .select({ id: post.id, slug: post.slug, title: post.title, excerpt: post.excerpt, image: post.image, imageAlt: post.imageAlt, publishedAt: post.publishedAt })
+    .from(post)
+    .innerJoin(schema.postTag, eq(schema.postTag.postId, post.id))
+    .where(and(eq(post.status, "published"), eq(schema.postTag.tagId, tagId)))
+    .orderBy(desc(post.publishedAt));
 }

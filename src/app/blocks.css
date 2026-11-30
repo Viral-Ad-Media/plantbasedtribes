@@ -1,0 +1,68 @@
+/*
+ * Content blocks produced by shortcodes in post bodies (see src/lib/render.ts):
+ * affiliate products, galleries, columns, buttons and video embeds.
+ * Shared by the public site and the dashboard previews.
+ */
+.pb-columns { display: grid; gap: 1.5rem; margin: 1.75em 0; }
+@media (min-width: 640px) {
+  .pb-columns-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pb-columns-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .pb-columns-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.pb-col > :first-child { margin-top: 0; }
+
+.pb-gallery { display: grid; gap: 0.5rem; margin: 1.75em 0; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 640px) {
+  .pb-gallery-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .pb-gallery-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .pb-gallery-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+.pb-gallery-1 { grid-template-columns: 1fr; }
+.pb-gallery figure { margin: 0; aspect-ratio: 1; overflow: hidden; border-radius: 0.75rem; }
+.pb-gallery img { width: 100%; height: 100%; object-fit: cover; margin: 0 !important; }
+
+.pb-button-wrap { margin: 1.5em 0; }
+.pb-align-center { text-align: center; }
+.pb-align-right { text-align: right; }
+.pb-button {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 1.4rem;
+  border-radius: 9999px; font-weight: 600; text-decoration: none !important; transition: transform 0.15s, background 0.15s;
+}
+.pb-button:active { transform: scale(0.98); }
+.pb-button-primary { background: var(--pb-button, #184906); color: #fff !important; }
+.pb-button-primary:hover { filter: brightness(1.12); }
+.pb-button-outline { border: 2px solid var(--pb-button, #184906); color: var(--pb-button, #184906) !important; }
+
+.pb-embed { position: relative; aspect-ratio: 16 / 9; margin: 1.75em 0; border-radius: 0.75rem; overflow: hidden; background: #000; }
+.pb-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* Affiliate product */
+.pb-product {
+  position: relative; display: grid; gap: 1.25rem; margin: 2em 0; padding: 1.25rem; border: 1px solid #e4e0d5; border-radius: 1rem;
+  background: #fff; box-shadow: 0 1px 2px rgb(0 0 0 / 0.04); color: #1d2419; font-family: inherit;
+  border-top: 4px solid var(--pb-accent, #f9c30c);
+}
+.pb-product-horizontal { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 560px) { .pb-product-horizontal { grid-template-columns: 200px minmax(0, 1fr); align-items: center; } }
+.pb-product-vertical { max-width: 380px; text-align: center; }
+.pb-product-vertical .pb-product-cta { justify-content: center; }
+.pb-product-compact { grid-template-columns: 72px minmax(0, 1fr); align-items: center; padding: 0.75rem 1rem; gap: 1rem; }
+.pb-product-compact .pb-product-desc, .pb-product-compact .pb-product-pros, .pb-product-compact .pb-product-cons { display: none; }
+.pb-product-compact .pb-product-image img { aspect-ratio: 1; }
+.pb-product-badge {
+  position: absolute; top: -0.85rem; left: 1rem; padding: 0.15rem 0.7rem; border-radius: 9999px; font-size: 0.75rem; font-weight: 700;
+  background: var(--pb-accent, #f9c30c); color: #1d2419; letter-spacing: 0.02em;
+}
+.pb-product-image { display: block; border-radius: 0.75rem; overflow: hidden; background: #f2efe7; }
+.pb-product-image img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; margin: 0 !important; }
+.pb-product-name { margin: 0 !important; font-size: 1.15rem; font-weight: 700; line-height: 1.3; }
+.pb-product-rating { margin: 0.2rem 0 0 !important; color: #b07a00; font-weight: 600; font-size: 0.9rem; }
+.pb-product-desc { margin: 0.5rem 0 0 !important; color: #5a6155; font-size: 0.95rem; line-height: 1.55; }
+.pb-product-pros, .pb-product-cons { list-style: none; margin: 0.6rem 0 0 !important; padding: 0 !important; font-size: 0.9rem; }
+.pb-product-pros li, .pb-product-cons li { margin: 0.15rem 0 !important; padding-left: 1.4rem !important; position: relative; }
+.pb-product-pros li::before { content: "✓"; position: absolute; left: 0; color: #2b6a12; font-weight: 700; }
+.pb-product-cons li::before { content: "✕"; position: absolute; left: 0; color: #b32d2e; font-weight: 700; }
+.pb-product-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem; margin: 0.9rem 0 0 !important; }
+.pb-product-price { font-size: 1.15rem; font-weight: 700; }
+
+.pb-disclosure { font-size: 0.875rem; color: #5a6155; background: #f2efe7; border-radius: 0.75rem; padding: 0.75rem 1rem; }

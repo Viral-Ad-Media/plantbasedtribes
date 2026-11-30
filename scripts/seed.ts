@@ -4,10 +4,12 @@
  * Safe to re-run: posts and categories are upserted by slug/path.
  */
 import "dotenv/config";
-import { readFileSync, existsSync } from "node:fs";
+import { readFileSync, existsSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { sql } from "drizzle-orm";
 import { db, schema } from "../src/db";
+import { refreshScores } from "../src/lib/seo/server";
+import { slugify } from "../src/lib/seo/analyze";
 
 type SeedPost = { slug: string; title: string; updatedAt: string; image: string | null; category: string };
 type SeedCat = { path: string; slug: string; name: string; parent: string | null };
@@ -78,6 +80,10 @@ async function main() {
       status: body ? "published" : "draft",
       publishedAt: publishedFromImage(p.image, idx),
       updatedAt: new Date(p.updatedAt),
+      focusKeyword: meta.focusKeyword || null,
+      secondaryKeywords: meta.secondaryKeywords || null,
+      seoTitle: meta.seoTitle || null,
+      metaDescription: meta.metaDescription || null,
     };
     const [row] = await db
       .insert(schema.post)
@@ -89,7 +95,44 @@ async function main() {
     await db.delete(schema.postCategory).where(sql`${schema.postCategory.postId} = ${row.id}`);
     const ids = [...new Set(paths.map((x) => catId.get(x)).filter((x): x is number => !!x))];
     if (ids.length) await db.insert(schema.postCategory).values(ids.map((categoryId) => ({ postId: row.id, categoryId })));
+
+    await db.delete(schema.postTag).where(sql`${schema.postTag.postId} = ${row.id}`);
+    for (const name of (meta.tags ?? "").split(",").map((t) => t.trim()).filter(Boolean)) {
+      const [t] = await db.insert(schema.tag).values({ slug: slugify(name), name }).onConflictDoUpdate({ target: schema.tag.slug, set: { name } }).returning({ id: schema.tag.id });
+      await db.insert(schema.postTag).values({ postId: row.id, tagId: t.id }).onConflictDoNothing();
+    }
   }
+
+  // Media library: register every image that ships in /public/images.
+  const root = path.join(__dirname, "../public");
+  const walk = (dir: string): string[] =>
+    readdirSync(dir).flatMap((f) => (statSync(path.join(dir, f)).isDirectory() ? walk(path.join(dir, f)) : [path.join(dir, f)]));
+  const alts = new Map(
+    (await db.select({ image: schema.post.image, alt: schema.post.imageAlt }).from(schema.post)).filter((r) => r.image).map((r) => [r.image!, r.alt ?? ""]),
+  );
+  let mediaCount = 0;
+  for (const file of walk(path.join(root, "images")).filter((f) => /\.(jpe?g|png|webp|gif|avif)$/i.test(f))) {
+    const url = "/" + path.relative(root, file).split(path.sep).join("/");
+    const filename = path.basename(file);
+    const ext = filename.split(".").pop()!.toLowerCase();
+    const mime = ext === "jpg" ? "image/jpeg" : `image/${ext}`;
+    const m = url.match(/\/images\/(\d{4})\/(\d{2})\//);
+    await db
+      .insert(schema.media)
+      .values({
+        filename,
+        url,
+        mime,
+        size: statSync(file).size,
+        alt: alts.get(url) ?? "",
+        title: filename.replace(/\.[a-z0-9]+$/i, "").replace(/[-_]+/g, " "),
+        createdAt: m ? new Date(Date.UTC(+m[1], +m[2] - 1, 1)) : new Date(),
+      })
+      .onConflictDoUpdate({ target: schema.media.url, set: { alt: alts.get(url) ?? "" } });
+    mediaCount++;
+  }
+  const scored = await refreshScores();
+  console.log(`Registered ${mediaCount} media files and scored ${scored} posts.`);
   console.log(`Seeded ${catRows.length} categories and ${data.posts.length} posts (${withContent} with content).`);
   process.exit(0);
 }

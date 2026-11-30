@@ -6,7 +6,15 @@ prep: 15
 cook: 30
 servings: 4
 categories: recipe/diet/vegan, recipe/diet/gluten-free, recipe/season/autumn, method/10-ingredients-or-less
+focusKeyword: cauliflower steaks
+secondaryKeywords: raisin relish
+seoTitle: "Cauliflower Steaks: Easy 45-Minute Roast With Raisin Relish"
+metaDescription: "Thick roasted cauliflower steaks, golden and tender, topped with a sweet-and-sour raisin relish with capers and herbs. An easy, elegant vegan main."
+imageAlt: "Golden roasted cauliflower steaks topped with raisin and caper relish"
+tags: cauliflower, dinner party, roasted, gluten free
 ---
+Cauliflower steaks are an elegant, simple vegan main with crisp golden edges and a tender centre.
+
 Cauliflower steaks are an elegant way to turn a humble vegetable into a main course. The relish of golden raisins, capers, vinegar and herbs is sweet, salty and tangy all at once, and makes a perfect contrast to the nutty roasted cauliflower.
 
 ## Ingredients
@@ -34,6 +42,29 @@ Cauliflower steaks are an elegant way to turn a humble vegetable into a main cou
 4. Meanwhile, soak the raisins in the vinegar for 10 minutes. Stir in the capers, shallot, oil, parsley and pine nuts.
 5. Serve the steaks topped with a generous spoonful of relish.
 
-## Tips
-
+## Tips for the best cauliflower steaks
 - Roast the leftover florets alongside the steaks to serve as a side.
+
+## How to cut cauliflower steaks
+
+Remove the leaves and trim the stem, leaving the core intact. Stand the cauliflower upright and cut 2 or 3 thick slices, about 2.5 cm, from the centre. The core holds each steak together.
+
+The outer florets that fall off can be roasted on the same tray or saved for [roasted cauliflower salad](/roasted-cauliflower-salad).
+
+## Serving ideas
+
+Spoon the raisin relish over the hot cauliflower steaks. Serve with a bowl of [creamy vegan broccoli soup](/vegan-broccoli-soup) or a simple salad. Golden raisins add natural sweetness; see their nutrients in [USDA FoodData Central](https://fdc.nal.usda.gov/).
+
+## Frequently asked questions
+
+### Why do my cauliflower steaks fall apart?
+
+They were cut too thin or too far from the core. Only the centre slices hold together, so expect 2 to 3 steaks per head.
+
+### Can I grill cauliflower steaks?
+
+Yes. Par-boil for 3 minutes, then grill over medium heat for 5 to 6 minutes per side.
+
+### Can I make the relish ahead?
+
+Yes. It keeps for 3 days in the fridge. Add the herbs just before serving.

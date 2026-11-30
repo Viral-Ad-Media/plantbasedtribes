@@ -5,6 +5,8 @@ import sanitizeHtml from "sanitize-html";
 import { db, schema } from "@/db";
 import type { Product } from "@/db/schema";
 import { htmlToText, slugify } from "@/lib/seo/analyze";
+import { productHtml } from "@/lib/product-html";
+import { getWidgets } from "@/lib/settings";
 
 /*
  * Post body renderer. Markdown plus a few WordPress-style shortcodes:
@@ -103,6 +105,9 @@ export async function renderPostBody(markdown: string): Promise<{ segments: Body
   const toc: TocItem[] = [];
   const used = new Set<string>();
   const segments: BodySegment[] = [];
+  // Settings → Widgets → "Post disclosure", shown on posts that contain affiliate products.
+  const { postDisclosure } = await getWidgets();
+  if (postDisclosure && products.length) segments.push({ type: "html", html: `<p class="pb-disclosure">${esc(postDisclosure)}</p>` });
   const parts = markdown.split(/(\[product[^\]]*\])/gi);
   for (const part of parts) {
     const pm = part.match(/^\[product[^\]]*id\s*=\s*["“]?(\d+)/i);
@@ -127,18 +132,4 @@ export async function renderPostHtml(markdown: string) {
   return { html, toc };
 }
 
-export function productHtml(p: Product) {
-  const rel = p.sponsored ? "sponsored nofollow noopener" : "noopener";
-  const list = (s: string, cls: string) => {
-    const items = s.split("\n").map((x) => x.trim()).filter(Boolean);
-    return items.length ? `<ul class="${cls}">${items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : "";
-  };
-  return `<div class="pb-product pb-product-${p.layout}" style="--pb-accent:${esc(p.accentColor)};--pb-button:${esc(p.buttonColor)}">
-${p.badge ? `<span class="pb-product-badge">${esc(p.badge)}</span>` : ""}
-${p.image ? `<a class="pb-product-image" href="/go/${p.id}" target="_blank" rel="${rel}"><img src="${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" loading="lazy"></a>` : ""}
-<div class="pb-product-body"><p class="pb-product-name">${esc(p.name)}</p>
-${p.rating ? `<p class="pb-product-rating">${esc(p.rating)}</p>` : ""}
-${p.description ? `<p class="pb-product-desc">${esc(p.description)}</p>` : ""}
-${list(p.pros, "pb-product-pros")}${list(p.cons, "pb-product-cons")}
-<p class="pb-product-cta">${p.price ? `<span class="pb-product-price">${esc(p.price)}</span>` : ""}<a class="pb-button pb-button-primary" href="/go/${p.id}" target="_blank" rel="${rel}">${esc(p.buttonText)}</a></p></div></div>`;
-}
+export { productHtml };

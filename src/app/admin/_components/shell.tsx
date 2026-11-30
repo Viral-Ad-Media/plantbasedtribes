@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { authClient } from "@/lib/auth-client";
 import { Icons } from "./icons";
 
-type Role = "admin" | "editor" | "author" | "reader";
+type Role = "admin" | "editor" | "author" | "contributor" | "reader";
 type Item = { href: string; label: string; icon: keyof typeof Icons; match: RegExp; sub?: { href: string; label: string; match?: RegExp }[]; roles?: Role[]; badge?: number };
 
 export function AdminShell({
@@ -62,7 +62,28 @@ export function AdminShell({
         { href: "/admin/pages/new", label: "Add New Page", match: /^\/admin\/pages\/new/ },
       ],
     },
+    {
+      href: "/admin/products",
+      label: "Products",
+      icon: "products",
+      match: /^\/admin\/products/,
+      sub: [
+        { href: "/admin/products", label: "All Products", match: /^\/admin\/products(\/\d+)?$/ },
+        { href: "/admin/products/new", label: "Add New Product", match: /^\/admin\/products\/new/ },
+      ],
+    },
     "sep",
+    {
+      href: "/admin/appearance",
+      label: "Appearance",
+      icon: "appearance",
+      roles: ["admin"],
+      match: /^\/admin\/appearance/,
+      sub: [
+        { href: "/admin/appearance", label: "Menus", match: /^\/admin\/appearance$/ },
+        { href: "/admin/appearance/widgets", label: "Widgets", match: /^\/admin\/appearance\/widgets/ },
+      ],
+    },
     {
       href: "/admin/seo",
       label: "SEO",
@@ -70,6 +91,7 @@ export function AdminShell({
       match: /^\/admin\/seo/,
       sub: [
         { href: "/admin/seo", label: "Content Audit", match: /^\/admin\/seo$/ },
+        { href: "/admin/seo/redirections", label: "Redirections", match: /^\/admin\/seo\/redirections/ },
         { href: "/admin/seo/settings", label: "Titles & Scoring", match: /^\/admin\/seo\/settings/ },
       ],
     },
@@ -89,8 +111,16 @@ export function AdminShell({
       href: "/admin/profile",
       label: "Profile",
       icon: "users",
-      roles: ["editor", "author"],
+      roles: ["editor", "author", "contributor"],
       match: /^\/admin\/profile/,
+    },
+    {
+      href: "/admin/tools",
+      label: "Tools",
+      icon: "tools",
+      roles: ["admin"],
+      match: /^\/admin\/tools/,
+      sub: [{ href: "/admin/tools", label: "Import & Export", match: /^\/admin\/tools/ }],
     },
     {
       href: "/admin/settings",
@@ -136,6 +166,7 @@ export function AdminShell({
               <Link href="/admin/posts/new">Post</Link>
               <Link href="/admin/media/new">Media</Link>
               <Link href="/admin/pages/new">Page</Link>
+              <Link href="/admin/products/new">Product</Link>
               {user.role === "admin" && <Link href="/admin/users/new">User</Link>}
             </div>
           </div>

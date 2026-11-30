@@ -6,7 +6,15 @@ prep: 10
 cook: 10
 servings: 2
 categories: recipe/diet/vegan, method/30-minutes-or-less, method/easy-weeknight-dinners, method/10-ingredients-or-less
+focusKeyword: peanut noodles
+secondaryKeywords: kale bowl
+seoTitle: "Peanut Noodles: Easy 20-Minute Kale Bowl With Lime Sauce"
+metaDescription: "Quick peanut noodles tossed with crispy kale and crunchy veg in a creamy peanut-lime sauce. An easy, satisfying vegan dinner in 20 minutes."
+imageAlt: "Bowl of peanut noodles with crispy kale, carrots and chopped peanuts"
+tags: noodles, peanuts, kale, quick
 ---
+These peanut noodles are the kind of dinner you can make from the cupboard on a tired Tuesday.
+
 Kale and noodles might not be an obvious pairing, but stir-fried until just wilted and coated in creamy peanut sauce, kale is fantastic. This bowl comes together in 20 minutes from mostly pantry ingredients.
 
 ## Ingredients
@@ -35,6 +43,29 @@ Kale and noodles might not be an obvious pairing, but stir-fried until just wilt
 4. Add the noodles and sauce and toss together until coated.
 5. Serve in bowls topped with chopped peanuts.
 
-## Tips
-
+## Tips for the best peanut noodles
 - Use rice noodles and tamari for a gluten-free bowl.
+
+## Why this peanut noodle kale bowl works
+
+The sauce is creamy, salty, sweet and sharp all at once, thanks to peanut butter, soy sauce, maple and lime. Whisk it with hot water so it's pourable and coats every strand.
+
+Crisping the kale in a hot pan gives it a slightly charred edge that's delicious against the soft noodles. It makes the kale bowl feel more interesting than a pile of steamed greens.
+
+## Serving ideas
+
+Add baked tofu or edamame for extra protein. If you like these peanut noodles, try our [Indian-spiced peanutty noodles](/indian-peanutty-noodles) or the [tofu cucumber salad with spicy peanut dressing](/tofu-cucumber-salad). Peanuts are a good source of protein and healthy fats, as the [Harvard Nutrition Source](https://nutritionsource.hsph.harvard.edu/nuts-for-the-heart/) explains.
+
+## Frequently asked questions
+
+### Can I eat peanut noodles cold?
+
+Yes. They make a great cold lunch. Loosen the sauce with a splash of water or lime juice, as it thickens in the fridge.
+
+### Which noodles work best?
+
+Ramen, udon, rice noodles or wholewheat spaghetti all work. Use rice noodles for gluten-free peanut noodles, with tamari instead of soy sauce.
+
+### Can I make it nut-free?
+
+Swap the peanut butter for sunflower seed butter or tahini and top with toasted seeds.

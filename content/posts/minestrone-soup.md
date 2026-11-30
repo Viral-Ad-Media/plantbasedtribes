@@ -6,7 +6,15 @@ prep: 15
 cook: 35
 servings: 6
 categories: recipe/diet/vegan, recipe/season/autumn, recipe/season/winter, method/budget-friendly, method/comfort-food, method/kids-friendly
+focusKeyword: minestrone
+secondaryKeywords: italian vegetable soup
+seoTitle: "Minestrone: Classic Vegan Italian Soup in 45 Minutes"
+metaDescription: "A big pot of classic vegan minestrone with beans, pasta, courgette and kale in a tomato broth. Hearty, healthy and a great way to use up vegetables."
+imageAlt: "Pot of classic vegan minestrone soup with beans, pasta and basil"
+tags: italian, beans, pasta, batch cooking
 ---
+Minestrone is the ultimate use-it-up soup, and every Italian family makes it a little differently.
+
 Minestrone is less a fixed recipe and more a way of cooking: start with a good soffritto of onion, carrot and celery, add whatever vegetables are in season, then bulk it out with beans and small pasta. This version is the one we come back to again and again.
 
 ## Ingredients
@@ -35,7 +43,34 @@ Minestrone is less a fixed recipe and more a way of cooking: start with a good s
 5. Stir in the kale for the final 2 minutes. Remove the bay leaf and season well.
 6. Serve with torn basil and a drizzle of good olive oil.
 
-## Tips
-
+## Tips for the best minestrone
 - For gluten-free minestrone, use rice or gluten-free pasta.
 - If you plan to freeze it, cook the pasta separately and add it when reheating so it doesn't go soft.
+
+## How to make minestrone your own
+
+Think of the recipe as a guide. In spring, use peas, asparagus and green beans. In winter, add potato, squash and cavolo nero. The constant is a slow-cooked base of onion, carrot and celery, plus beans and a little pasta.
+
+A Parmesan rind is traditional in non-vegan versions. For a vegan minestrone with the same savoury depth, stir in a spoon of white miso or nutritional yeast at the end.
+
+## Serving ideas
+
+Serve this Italian vegetable soup with crusty bread and a drizzle of olive oil. It pairs well with our [vegan antipasto chopped salad](/vegan-antipasto-chopped-salad), and for dessert, try the [lemon shortbread cookies](/lemon-shortbread-cookies).
+
+## Storing minestrone
+
+Minestrone tastes even better the next day. If you're planning leftovers, cook the pasta separately so it doesn't go soft. The soup keeps for 4 days in the fridge; see the [FoodSafety.gov storage chart](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts) for general guidance.
+
+## Frequently asked questions
+
+### What pasta is best for minestrone?
+
+Small shapes like ditalini, small shells or broken spaghetti work best. For gluten-free minestrone, use rice or a gluten-free pasta.
+
+### Can I freeze minestrone?
+
+Yes, without the pasta. Freeze the soup for up to 3 months and add freshly cooked pasta when you reheat.
+
+### Is minestrone healthy?
+
+Very. It's packed with vegetables, fibre and plant protein from the beans, and it's low in fat.

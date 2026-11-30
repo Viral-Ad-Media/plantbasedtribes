@@ -6,7 +6,15 @@ prep: 20
 cook: 25
 servings: 4
 categories: recipe/diet/vegan, recipe/diet/gluten-free, method/kids-friendly, method/easy-weeknight-dinners
+focusKeyword: baked falafel
+secondaryKeywords: tahini sauce
+seoTitle: "Baked Falafel: Crispy 45-Minute Oven Recipe With Tahini"
+metaDescription: "Crisp, herby baked falafel served with cucumber, tomato and a creamy lemon tahini sauce. A healthy oven-baked version of the classic."
+imageAlt: "Crispy baked falafel with cucumbers, tomatoes and tahini sauce"
+tags: chickpeas, middle eastern, tahini, meal prep
 ---
+This baked falafel is crisp outside, green and herby inside, and much easier than deep-frying.
+
 Authentic falafel is made with soaked raw chickpeas rather than tinned, which gives it a light, fluffy texture inside. Baking instead of frying keeps them simple to make at home and still gives a lovely golden crust.
 
 ## Ingredients
@@ -36,7 +44,30 @@ Authentic falafel is made with soaked raw chickpeas rather than tinned, which gi
 4. Bake for 25 minutes, turning halfway, until golden and crisp.
 5. Whisk the tahini sauce until smooth. Serve the falafel with cucumber, tomato, tahini and warm bread.
 
-## Tips
-
+## Tips for the best baked falafel
 - Don't use tinned chickpeas. They're too soft and the falafel will fall apart.
 - Use gluten-free flatbreads to keep the meal gluten-free.
+
+## Why use dried chickpeas for baked falafel?
+
+Soaked dried chickpeas are the secret to falafel that holds together. They're starchy and firm, while tinned chickpeas are too wet and make mushy falafel.
+
+Pulse the mixture until it looks like coarse sand. Too smooth and the baked falafel turns dense; too chunky and it falls apart.
+
+## Serving ideas
+
+Stuff into pitta with cucumber, tomato and plenty of tahini sauce, or serve with our [quinoa chickpea salad](/quinoa-chickpea-salad) and [roasted cauliflower salad](/roasted-cauliflower-salad). Chickpeas are a brilliant source of plant protein; read more in the [Harvard Nutrition Source](https://nutritionsource.hsph.harvard.edu/legumes-pulses/).
+
+## Frequently asked questions
+
+### Can I use tinned chickpeas for baked falafel?
+
+It's not recommended. Tinned chickpeas are cooked and too wet, so the falafel falls apart. If you must, add 2 to 3 tablespoons of flour.
+
+### Can I air fry the falafel?
+
+Yes. Air fry at 190°C for 12 to 15 minutes, turning halfway.
+
+### Can I freeze baked falafel?
+
+Yes. Freeze baked falafel for up to 3 months and reheat in the oven.

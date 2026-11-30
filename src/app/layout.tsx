@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Figtree } from "next/font/google";
 import { SITE } from "@/lib/site";
+import { getGeneralSettings } from "@/lib/settings";
 import "./globals.css";
+import "./blocks.css";
 
 // Warm, friendly consumer pairing: Bricolage Grotesque for headings, Figtree for text.
 const display = Bricolage_Grotesque({ variable: "--font-display-face", subsets: ["latin"], weight: ["600"] });
@@ -14,14 +16,18 @@ export const viewport: Viewport = {
   themeColor: "#faf8f3",
 };
 
-export const metadata: Metadata = {
-  metadataBase: new URL(SITE.url),
-  title: { default: `${SITE.name} | ${SITE.tagline}`, template: `%s | ${SITE.name}` },
-  description:
-    "Easy vegan and plant-based recipes, soups, salads, smoothies and beginner guides to eating more plants.",
-  openGraph: { siteName: SITE.name, type: "website" },
-  twitter: { card: "summary_large_image" },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const g = await getGeneralSettings();
+  return {
+    metadataBase: new URL(SITE.url),
+    title: { default: `${g.siteTitle} | ${g.tagline}`, template: `%s | ${g.siteTitle}` },
+    description:
+      "Easy vegan and plant-based recipes, soups, salads, smoothies and beginner guides to eating more plants.",
+    openGraph: { siteName: g.siteTitle, type: "website" },
+    twitter: { card: "summary_large_image" },
+    ...(g.discourageSearch ? { robots: { index: false, follow: false } } : {}),
+  };
+}
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
