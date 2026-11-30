@@ -6,7 +6,7 @@ import { getSession } from "@/lib/auth";
 export async function SiteHeader() {
   const session = await getSession();
   const role = (session?.user as { role?: string } | undefined)?.role;
-  const isAdmin = role === "admin" || role === "editor" || role === "author";
+  const isAdmin = !!role && role !== "reader";
   const account = isAdmin
     ? { href: "/admin", label: "Admin" }
     : session

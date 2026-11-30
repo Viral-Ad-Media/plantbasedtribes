@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Figtree } from "next/font/google";
 import { SITE } from "@/lib/site";
 import "./globals.css";
+import "./blocks.css";
 
 // Warm, friendly consumer pairing: Bricolage Grotesque for headings, Figtree for text.
 const display = Bricolage_Grotesque({ variable: "--font-display-face", subsets: ["latin"], weight: ["600"] });

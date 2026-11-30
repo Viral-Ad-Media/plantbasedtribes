@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { authClient } from "@/lib/auth-client";
 import { Icons } from "./icons";
 
-type Role = "admin" | "editor" | "author" | "reader";
+type Role = "admin" | "editor" | "author" | "contributor" | "reader";
 type Item = { href: string; label: string; icon: keyof typeof Icons; match: RegExp; sub?: { href: string; label: string; match?: RegExp }[]; roles?: Role[]; badge?: number };
 
 export function AdminShell({
@@ -89,7 +89,7 @@ export function AdminShell({
       href: "/admin/profile",
       label: "Profile",
       icon: "users",
-      roles: ["editor", "author"],
+      roles: ["editor", "author", "contributor"],
       match: /^\/admin\/profile/,
     },
     {

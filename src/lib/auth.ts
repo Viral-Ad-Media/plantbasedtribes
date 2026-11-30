@@ -36,6 +36,7 @@ export const ROLES = {
   admin: "Administrator",
   editor: "Editor",
   author: "Author",
+  contributor: "Contributor",
   reader: "Subscriber",
 } as const;
 export type Role = keyof typeof ROLES;
@@ -60,7 +61,12 @@ export async function requireStaff() {
   return { ...session, role };
 }
 
-/** Editors and admins can manage everyone's content; authors only their own. */
+/** Contributors write and submit for review; everyone else on staff can publish. */
+export function canPublish(role: Role | null) {
+  return role === "admin" || role === "editor" || role === "author";
+}
+
+/** Editors and admins can manage everyone's content; authors and contributors only their own. */
 export function canEditOthers(role: Role | null) {
   return role === "admin" || role === "editor";
 }
