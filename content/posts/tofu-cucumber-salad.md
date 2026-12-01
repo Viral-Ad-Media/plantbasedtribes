@@ -6,7 +6,15 @@ prep: 15
 cook: 10
 servings: 2
 categories: recipe/diet/vegan, method/30-minutes-or-less, method/easy-weeknight-dinners, recipe/season/summer
+focusKeyword: cucumber salad
+secondaryKeywords: spicy peanut dressing
+seoTitle: "Cucumber Salad: Easy Crispy Tofu Recipe in 25 Minutes"
+metaDescription: "Crispy tofu and cool smashed cucumber salad dressed in a spicy, creamy peanut sauce. A fresh, crunchy vegan meal on the table in 25 minutes."
+imageAlt: "Smashed cucumber salad with crispy tofu, sesame seeds and peanut dressing"
+tags: tofu, cucumber, spicy, quick
 ---
+This smashed cucumber salad with crispy tofu is cool, crunchy and coated in a spicy peanut dressing.
+
 Smashing cucumbers rather than slicing them creates rough edges that soak up dressing beautifully. Paired with golden pan-fried tofu and a spicy peanut sauce, it's a salad that easily makes a full meal.
 
 ## Ingredients
@@ -36,7 +44,30 @@ Smashing cucumbers rather than slicing them creates rough edges that soak up dre
 3. Whisk the dressing ingredients together until smooth.
 4. Toss the cucumber with half the dressing. Top with the tofu, drizzle with the rest and scatter with spring onions, coriander and sesame seeds.
 
-## Tips
-
+## Tips for the best cucumber salad
 - Use tamari and gluten-free cornflour for a gluten-free version.
 - Serve over rice or noodles to make it more substantial.
+
+## Why smash the cucumbers?
+
+Smashing cucumbers with the flat of a knife creates rough, craggy edges that grab hold of the dressing much better than neat slices. Salt them for 10 minutes and drain to draw out excess water, so the cucumber salad doesn't get watery.
+
+Toss the tofu in cornflour before frying for an extra-crisp coating.
+
+## Serving ideas
+
+Serve it over rice or noodles for a full meal. For more tofu ideas, try our [marinated tofu salad](/marinated-tofu-salad) or [peanut noodles with kale](/peanut-noodles-kale-bowl). Cucumbers are hydrating and low in calories; see [USDA FoodData Central](https://fdc.nal.usda.gov/).
+
+## Frequently asked questions
+
+### Can I make cucumber salad ahead?
+
+Salt and drain the cucumbers and make the dressing ahead, but toss them together just before serving. Fry the tofu fresh for the best crunch.
+
+### Which cucumbers are best?
+
+Small Persian or Lebanese cucumbers are crunchy with few seeds. English cucumbers also work.
+
+### How can I make it less spicy?
+
+Leave out the chilli oil or sriracha. The peanut dressing is still delicious on its own.

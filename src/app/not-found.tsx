@@ -1,8 +1,12 @@
 import Link from "next/link";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
 
 export default function NotFound() {
   return (
-    <div className="mx-auto max-w-2xl px-6 py-24 text-center md:py-32">
+    <>
+    <SiteHeader />
+    <main className="mx-auto max-w-2xl px-6 py-24 text-center md:py-32">
       <h1 className="display text-[2.5rem] text-ink md:text-6xl">
         We couldn&apos;t find that page. <span className="text-muted">It may have moved.</span>
       </h1>
@@ -11,6 +15,8 @@ export default function NotFound() {
         <Link href="/plant-based-recipe" className="btn">Browse recipes</Link>
         <Link href="/search" className="link-arrow">Search the site</Link>
       </div>
-    </div>
+    </main>
+    <SiteFooter />
+    </>
   );
 }

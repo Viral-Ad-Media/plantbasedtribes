@@ -1,6 +1,7 @@
-import { getAllCategories } from "@/lib/content";
-import { PostForm } from "../../post-form";
+import { EditorPage } from "../../_components/editor-page";
 
-export default async function NewPost() {
-  return <PostForm categories={await getAllCategories()} selected={[]} />;
+export const metadata = { title: "Add New Post" };
+
+export default function NewPost() {
+  return <EditorPage id={null} type="post" />;
 }

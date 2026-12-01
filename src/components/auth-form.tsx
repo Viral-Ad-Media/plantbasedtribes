@@ -51,6 +51,11 @@ export function AuthForm({ mode }: { mode: "sign-in" | "sign-up" }) {
           className={input}
         />
       </label>
+      {mode === "sign-in" && (
+        <p className="-mt-2 text-right text-sm">
+          <Link href="/forgot-password" className="text-muted underline underline-offset-4">Lost your password?</Link>
+        </p>
+      )}
       {error && (
         <p role="alert" className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-red-800">
           {error}

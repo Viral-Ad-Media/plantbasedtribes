@@ -6,7 +6,15 @@ prep: 40
 cook: 45
 servings: 8
 categories: recipe/diet/vegan, method/comfort-food, method/kids-friendly
+focusKeyword: mushroom lasagna
+secondaryKeywords: cashew béchamel
+seoTitle: "Mushroom Lasagna: Ultimate Vegan Spinach Bake (Serves 8)"
+metaDescription: "A vegan spinach and mushroom lasagna with garlicky mushrooms, rich tomato sauce and a creamy cashew béchamel. The ultimate crowd-pleasing family dinner."
+imageAlt: "Slice of vegan spinach and mushroom lasagna with cashew béchamel"
+tags: pasta, italian, mushrooms, family friendly
 ---
+This spinach and mushroom lasagna is rich, creamy and every bit as comforting as the classic.
+
 This lasagna is a labour of love that's well worth it. Garlicky mushrooms and spinach are layered with a herby tomato sauce and a silky cashew béchamel, then baked until bubbling and golden.
 
 ## Ingredients
@@ -50,6 +58,29 @@ This lasagna is a labour of love that's well worth it. Garlicky mushrooms and sp
 5. Cover with foil and bake for 30 minutes. Uncover and bake for 15 minutes more until golden.
 6. Rest for 15 minutes before slicing.
 
-## Tips
-
+## Tips for the best mushroom lasagna
 - Make it a day ahead; lasagna slices more neatly once it has rested.
+
+## The secrets to a great mushroom lasagna
+
+Cook the mushrooms in batches over a high heat so they brown rather than stew. Browned mushrooms have a deep, meaty flavour that makes the mushroom lasagna taste rich.
+
+Squeeze as much water as possible out of the wilted spinach. Excess water makes lasagna sloppy. The cashew béchamel is silky and creamy, and nutritional yeast gives it a cheesy note.
+
+## Serving and storing
+
+Let it rest for 15 minutes before slicing so the layers set. Serve with our [vegan antipasto chopped salad](/vegan-antipasto-chopped-salad) or a bowl of [minestrone](/minestrone-soup). Leftovers keep for 4 days and freeze well; follow the [USDA leftovers guidance](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety) for safe cooling.
+
+## Frequently asked questions
+
+### Can I make mushroom lasagna ahead?
+
+Yes. Assemble it up to a day ahead, cover and refrigerate. Add 10 to 15 minutes to the baking time.
+
+### Can I use no-boil lasagna sheets?
+
+Yes. Make the tomato sauce a little looser so the sheets have enough liquid to cook.
+
+### Can I make the béchamel nut-free?
+
+Yes. Make a roux with olive oil, flour and oat milk, seasoned with nutritional yeast and nutmeg.

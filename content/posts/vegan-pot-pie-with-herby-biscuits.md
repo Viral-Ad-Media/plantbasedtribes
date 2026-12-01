@@ -6,7 +6,15 @@ prep: 25
 cook: 40
 servings: 6
 categories: recipe/diet/vegan, recipe/season/winter, method/comfort-food, method/kids-friendly
+focusKeyword: vegan pot pie
+secondaryKeywords: herby biscuits
+seoTitle: "Vegan Pot Pie: Ultimate Herby Biscuit Comfort Food (Serves 6)"
+metaDescription: "A creamy vegan pot pie with vegetables and white beans baked under fluffy herby biscuits. Ultimate comfort food for chilly evenings and family dinners."
+imageAlt: "Vegan pot pie with golden herby biscuits and creamy vegetable filling"
+tags: comfort food, beans, baking, winter
 ---
+This vegan pot pie is the ultimate cosy dinner: a creamy filling under a blanket of golden herby biscuits.
+
 This pot pie skips the fiddly pastry in favour of easy drop biscuits flecked with fresh herbs. Underneath is a creamy, savoury stew of vegetables and white beans that's comforting and filling.
 
 ## Ingredients
@@ -46,6 +54,29 @@ This pot pie skips the fiddly pastry in favour of easy drop biscuits flecked wit
 5. For the biscuits, mix the flour, baking powder, salt and herbs. Rub in the butter, then stir in the milk to make a soft dough.
 6. Drop spoonfuls of dough over the filling. Bake for 25 minutes until the biscuits are golden.
 
-## Tips
-
+## Tips for the best vegan pot pie
 - If your pan isn't ovenproof, transfer the filling to a baking dish before adding the biscuits.
+
+## How to make a creamy vegan pot pie filling
+
+Cook the flour in the vegan butter for a minute before adding the stock and plant milk. That cooks out the raw flour taste and creates a silky, thick sauce.
+
+White beans add protein and body, and mushrooms bring savoury depth. Season the filling well, as the biscuits on top are fairly plain.
+
+## Serving and storing
+
+Serve the vegan pot pie straight from the dish with steamed greens or our [shaved Brussels sprouts salad](/shaved-brussels-sprouts-salad). For another cosy bake, try the [spinach and mushroom lasagna](/spinach-and-mushroom-lasagna). Leftovers keep for 3 days in the fridge, following the [FoodSafety.gov storage chart](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts).
+
+## Frequently asked questions
+
+### Can I use pastry instead of herby biscuits?
+
+Yes. Top the filling with a sheet of vegan puff pastry and bake at 200°C for 25 to 30 minutes.
+
+### Can I make vegan pot pie ahead?
+
+Make the filling up to 2 days ahead. Make the biscuits just before baking for the best rise.
+
+### Can I freeze it?
+
+Freeze the filling for up to 3 months. Thaw, warm through and top with fresh biscuits.

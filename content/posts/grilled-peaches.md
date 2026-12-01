@@ -6,7 +6,15 @@ prep: 10
 cook: 8
 servings: 4
 categories: recipe/diet/vegan, recipe/diet/gluten-free, recipe/season/summer, method/10-ingredients-or-less, method/30-minutes-or-less
+focusKeyword: grilled peaches
+secondaryKeywords: whipped coconut cream
+seoTitle: "Grilled Peaches: Easy 15-Minute Summer Dessert (Vegan)"
+metaDescription: "Juicy grilled peaches caramelised with maple and cinnamon, served with whipped coconut cream and toasted almonds. An easy 15-minute summer dessert."
+imageAlt: "Grilled peaches with caramelised grill marks and whipped coconut cream"
+tags: dessert, peaches, summer, bbq
 ---
+Grilled peaches are summer's easiest dessert: a few minutes over the heat turns them juicy, smoky and caramelised.
+
 Grilling brings out the natural sugars in ripe peaches, giving them caramelised stripes and a soft, jammy centre. Topped with cold whipped coconut cream and a drizzle of maple syrup, they make an effortless summer dessert.
 
 ## Ingredients
@@ -27,7 +35,30 @@ Grilling brings out the natural sugars in ripe peaches, giving them caramelised 
 4. Scoop the solid cream from the top of the chilled coconut milk and whip until fluffy.
 5. Serve the warm peaches with a spoonful of coconut cream, a drizzle of maple, almonds and mint.
 
-## Tips
-
+## Tips for the best grilled peaches
 - Nectarines and plums work just as well.
 - Swap the coconut cream for a scoop of vegan vanilla ice cream.
+
+## How to get perfect grill marks
+
+Use peaches that are ripe but still firm, so they hold their shape. Brush the cut sides with oil, then place them face down on a hot, clean grill and don't move them for 4 to 5 minutes.
+
+The maple and cinnamon go on after the first flip so the sugar doesn't burn. You can make grilled peaches on a griddle pan indoors too.
+
+## Serving ideas
+
+Spoon over whipped coconut cream and scatter with almonds and mint. They're a perfect finish to a barbecue with [portobello mushroom burgers](/portobello-mushroom-burger) and [grilled summer vegetable salad](/grilled-summer-vegetable-salad). Peaches are a good source of vitamin C; see the [USDA FoodData Central database](https://fdc.nal.usda.gov/) for details.
+
+## Frequently asked questions
+
+### How do I whip coconut cream?
+
+Chill a tin of full-fat coconut milk overnight. Scoop off the solid cream, leaving the water behind, and whisk for 1 to 2 minutes until fluffy.
+
+### Can I make grilled peaches in the oven?
+
+Yes. Roast them cut-side up at 200°C for 15 to 20 minutes, or put them under a hot grill for 5 to 8 minutes.
+
+### What other fruit can I grill?
+
+Nectarines, plums, apricots and pineapple all grill beautifully.
