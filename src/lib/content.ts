@@ -31,6 +31,9 @@ export async function getPublishedPosts(opts: { limit?: number; offset?: number 
 }
 
 export async function getPostBySlug(slug: string, includeDrafts = false) {
+  // Post slugs never contain a dot, so file requests (favicon.ico, wp-login.php,
+  // apple-touch-icon.png...) that fall through to /[slug] skip the database.
+  if (slug.includes(".")) return null;
   const rows = await db
     .select()
     .from(post)
