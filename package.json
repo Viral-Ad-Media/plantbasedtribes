@@ -5,10 +5,12 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "vercel-build": "tsx scripts/db-deploy.ts && next build",
     "start": "next start",
     "lint": "eslint",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
+    "db:deploy": "tsx scripts/db-deploy.ts",
     "db:push": "drizzle-kit push",
     "db:seed": "tsx --conditions=react-server scripts/seed.ts",
     "seo:audit": "tsx scripts/seo-audit.ts",
