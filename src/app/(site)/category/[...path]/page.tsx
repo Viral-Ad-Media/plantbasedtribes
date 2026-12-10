@@ -6,6 +6,12 @@ import { getAllCategories, getCategoryByPath, getPostsInCategory } from "@/lib/c
 
 type Props = { params: Promise<{ path: string[] }> };
 
+/** Rendered on the first visit, then served from the cache until the admin saves content (or a day passes). */
+export const revalidate = 86400;
+export async function generateStaticParams() {
+  return [];
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const cat = await getCategoryByPath((await params).path.join("/"));
   return cat ? { title: cat.name, description: cat.description ?? `Plant-based ${cat.name.toLowerCase()} recipes.` } : {};

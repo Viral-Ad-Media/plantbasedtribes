@@ -2,7 +2,8 @@ import type { MetadataRoute } from "next";
 import { getAllCategories, getPublishedPosts } from "@/lib/content";
 import { SITE } from "@/lib/site";
 
-export const dynamic = "force-dynamic";
+/** Rebuilt when the admin saves content, and once a day as a backstop. */
+export const revalidate = 86400;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [posts, cats] = await Promise.all([getPublishedPosts({ limit: 5000 }), getAllCategories()]);

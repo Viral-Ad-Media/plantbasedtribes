@@ -170,7 +170,7 @@ export function PostEditor(props: EditorProps) {
     setTagInput("");
   };
 
-  const viewUrl = `/${p.slug}${props.status === "published" ? "" : "?preview=1"}`;
+  const viewUrl = props.status === "published" ? `/${p.slug}` : `/preview/${p.slug}`;
   const statusLabel = { draft: "Draft", pending: "Pending Review", published: "Published", trash: "Trash" }[props.status] ?? "Draft";
   const wordCount = result.stats.words;
 
