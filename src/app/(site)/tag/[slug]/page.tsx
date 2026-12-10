@@ -5,6 +5,12 @@ import { getPostsWithTag, getTagBySlug } from "@/lib/content";
 
 type Props = { params: Promise<{ slug: string }> };
 
+/** Rendered on the first visit, then served from the cache until the admin saves content (or a day passes). */
+export const revalidate = 86400;
+export async function generateStaticParams() {
+  return [];
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const tag = await getTagBySlug((await params).slug);
   return tag ? { title: `${tag.name} recipes`, description: tag.description ?? `Plant-based recipes and guides tagged ${tag.name}.`, robots: { index: false, follow: true } } : {};

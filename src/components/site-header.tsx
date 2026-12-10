@@ -2,18 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { SITE } from "@/lib/site";
 import { getMenus, getWidgets } from "@/lib/settings";
-import { getSession } from "@/lib/auth";
+import { AccountLink } from "./account-link";
 
 export async function SiteHeader() {
-  const [session, menus, widgets] = await Promise.all([getSession(), getMenus(), getWidgets()]);
+  const [menus, widgets] = await Promise.all([getMenus(), getWidgets()]);
   const NAV = menus.header;
-  const role = (session?.user as { role?: string } | undefined)?.role;
-  const isAdmin = !!role && role !== "reader";
-  const account = isAdmin
-    ? { href: "/admin", label: "Admin" }
-    : session
-      ? { href: "/account", label: "Account" }
-      : { href: "/sign-in", label: "Sign in" };
 
   return (
     <>
@@ -50,9 +43,7 @@ export async function SiteHeader() {
               <path d="m20 20-3.5-3.5" />
             </svg>
           </Link>
-          <Link href={account.href} className="link-draw ml-2 py-1 text-ink">
-            {account.label}
-          </Link>
+          <AccountLink />
         </div>
       </div>
       <nav aria-label="Main" className="flex gap-1 overflow-x-auto border-t border-line px-4 text-[15px] font-medium lg:hidden">

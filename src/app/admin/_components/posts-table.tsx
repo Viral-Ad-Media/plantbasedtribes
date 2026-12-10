@@ -215,7 +215,7 @@ export async function PostsTable({ type, params }: { type: "post" | "page"; para
                           <span><Link href={`/admin/posts/${r.id}/revisions`}>Revisions</Link></span>
                           <span className="trash"><button name="action" value="trash" form={`row-${r.id}`}>Trash</button></span>
                           <span>
-                            <Link href={r.status === "published" ? `/${r.slug}` : `/${r.slug}?preview=1`} target="_blank">
+                            <Link href={r.status === "published" ? `/${r.slug}` : `/preview/${r.slug}`} target="_blank">
                               {r.status === "published" ? "View" : "Preview"}
                             </Link>
                           </span>
