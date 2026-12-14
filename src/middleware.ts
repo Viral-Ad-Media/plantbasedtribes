@@ -12,5 +12,5 @@ export async function middleware(req: NextRequest) {
 
 export const config = {
   runtime: "nodejs",
-  matcher: ["/((?!_next/|admin|api/|media/|go/|images/|brand/|favicon|icon|robots.txt|sitemap.xml).*)"],
+  matcher: ["/((?!_next/|admin|api/|media/|go/|images/|brand/|favicon|icon|apple-icon|manifest.webmanifest|og-default.jpg|robots.txt|sitemap.xml).*)"],
 };

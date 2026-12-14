@@ -29,9 +29,14 @@ export function buildPostMetadata(p: Post): Metadata {
       url: `/${p.slug}`,
       publishedTime: p.publishedAt.toISOString(),
       modifiedTime: p.updatedAt.toISOString(),
-      images: image ? [{ url: image, alt: p.imageAlt ?? p.title }] : [],
+      images: image ? [{ url: image, alt: p.imageAlt ?? p.title }] : [SITE.ogImage],
     },
-    twitter: { card: "summary_large_image", title: p.ogTitle || title || p.title, description: p.ogDescription || description, images: image ? [image] : [] },
+    twitter: {
+      card: "summary_large_image",
+      title: p.ogTitle || title || p.title,
+      description: p.ogDescription || description,
+      images: image ? [image] : [SITE.ogImage],
+    },
   };
 }
 

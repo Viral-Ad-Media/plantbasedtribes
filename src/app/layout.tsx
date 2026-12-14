@@ -13,7 +13,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#faf8f3",
+  themeColor: SITE.themeColor,
 };
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -23,8 +23,10 @@ export async function generateMetadata(): Promise<Metadata> {
     title: { default: `${g.siteTitle} | ${g.tagline}`, template: `%s | ${g.siteTitle}` },
     description:
       "Easy vegan and plant-based recipes, soups, salads, smoothies and beginner guides to eating more plants.",
-    openGraph: { siteName: g.siteTitle, type: "website" },
-    twitter: { card: "summary_large_image" },
+    applicationName: g.siteTitle,
+    appleWebApp: { title: g.siteTitle, statusBarStyle: "default" },
+    openGraph: { siteName: g.siteTitle, type: "website", locale: "en_US", images: [SITE.ogImage] },
+    twitter: { card: "summary_large_image", images: [SITE.ogImage] },
     ...(g.discourageSearch ? { robots: { index: false, follow: false } } : {}),
   };
 }
