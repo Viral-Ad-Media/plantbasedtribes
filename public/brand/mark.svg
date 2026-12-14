@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><g transform="translate(0.0,-36.0) scale(1.0)">
+  <defs>
+    <path id="leaf" d="M0,0 C92.0,-48.0 87.39999999999999,-192.0 0,-240.0 C-87.39999999999999,-192.0 -92.0,-48.0 0,0Z"/>
+    <clipPath id="cl"><use href="#leaf" transform="translate(222.0,372.0) rotate(-44.0)"/></clipPath>
+    <clipPath id="cr"><use href="#leaf" transform="translate(290.0,372.0) rotate(44.0)"/></clipPath>
+  </defs>
+  <use href="#leaf" transform="translate(222.0,372.0) rotate(-44.0)" fill="#fff"/>
+  <use href="#leaf" transform="translate(290.0,372.0) rotate(44.0)" fill="#fff"/>
+  <g clip-path="url(#cl)"><use href="#leaf" transform="translate(232.0,384.0) rotate(-44.0) scale(.97)" fill="#aed13d"/></g>
+  <g clip-path="url(#cr)"><use href="#leaf" transform="translate(280.0,384.0) rotate(44.0) scale(.97)" fill="#87ba41"/></g>
+  <g fill="none" stroke="#241f20" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <use href="#leaf" transform="translate(222.0,372.0) rotate(-44.0)"/>
+    <use href="#leaf" transform="translate(290.0,372.0) rotate(44.0)"/>
+    <path d="M165.7,304.5 L256,398.0 L346.3,304.5"/>
+  </g>
+</g></svg>
